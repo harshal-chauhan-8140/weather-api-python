@@ -1,5 +1,11 @@
 # Weather API
 
+## Explanation video
+
+[![Watch the explanation video](docs/demo.jpg)](docs/demo.mp4)
+
+▶ [Watch the video (1:44)](docs/demo.mp4)
+
 ## What can we do?
 
 - Get the current temperature and wind speed for any location: `GET /weather?latitude=19.07&longitude=72.87`
