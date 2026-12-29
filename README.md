@@ -2,9 +2,7 @@
 
 ## Explanation video
 
-[![Watch the explanation video](docs/demo.jpg)](docs/demo.mp4)
-
-▶ [Watch the video (1:44)](docs/demo.mp4)
+https://github.com/user-attachments/assets/e2a514c9-0950-490a-9d85-787d39ff25a4
 
 ## What can we do?
 
